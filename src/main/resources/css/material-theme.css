@@ -1,0 +1,143 @@
+/*
+ * Material Design Theme for JavaFX
+ * Defines the core variables, typography, colors, and shadows.
+ */
+
+.root {
+    /* =========================================================================
+     * Color Palette
+     * Based on Material Design standards (Indigo Primary / Pink Accent)
+     * ========================================================================= */
+    -fx-primary: #3F51B5;           /* Indigo 500 */
+    -fx-primary-dark: #303F9F;      /* Indigo 700 */
+    -fx-primary-light: #C5CAE9;     /* Indigo 100 */
+
+    -fx-accent: #E91E63;            /* Pink 500 */
+    -fx-accent-dark: #C2185B;       /* Pink 700 */
+
+    /* Generic UI Colors */
+    -fx-bg-color: #FAFAFA;          /* Activity/App background */
+    -fx-surface-color: #FFFFFF;     /* Cards, dialogs, menus */
+    -fx-text-primary: #212121;      /* 87% black */
+    -fx-text-secondary: #757575;    /* 54% black */
+    -fx-text-hint: #BDBDBD;         /* 38% black */
+    -fx-divider-color: #E0E0E0;     /* 12% black */
+
+    /* DFS Semantic Colors */
+    -fx-dfs-white: #FFFFFF;         /* Unvisited */
+    -fx-dfs-gray: #9E9E9E;          /* Discovered */
+    -fx-dfs-black: #424242;         /* Finished */
+    
+    /* DFS Edge Classifications */
+    -fx-edge-tree: #4CAF50;         /* Green 500 */
+    -fx-edge-back: #F44336;         /* Red 500 */
+    -fx-edge-forward: #2196F3;      /* Blue 500 */
+    -fx-edge-cross: #FF9800;        /* Orange 500 */
+
+    /* =========================================================================
+     * Typography
+     * ========================================================================= */
+    -fx-font-family: 'Roboto', 'Segoe UI', 'Helvetica', sans-serif;
+    -fx-font-size: 14px;
+}
+
+/* =============================================================================
+ * Structural Classes
+ * ============================================================================= */
+
+.root-bg {
+    -fx-background-color: -fx-bg-color;
+}
+
+.surface-card {
+    -fx-background-color: -fx-surface-color;
+    -fx-background-radius: 4px;
+    -fx-padding: 16px;
+    /* Material Design Elevation 2 */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.14), 4, 0, 0, 2)
+                dropshadow(gaussian, rgba(0, 0, 0, 0.12), 5, 0, 0, 1)
+                dropshadow(gaussian, rgba(0, 0, 0, 0.20), 4, 0, 0, 1);
+}
+
+.surface-card-high {
+    -fx-background-color: -fx-surface-color;
+    -fx-background-radius: 4px;
+    /* Material Design Elevation 4 */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 5, 0, 0, 4)
+                dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0, 0, 1)
+                dropshadow(gaussian, rgba(0,0,0,0.20), 4, 0, 0, 2);
+}
+
+/* =============================================================================
+ * Buttons
+ * ============================================================================= */
+
+.button {
+    -fx-font-family: 'Roboto', sans-serif;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-text-primary;
+    -fx-background-color: transparent;
+    -fx-background-radius: 4px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+
+.button:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.04);
+}
+
+.button:pressed {
+    -fx-background-color: rgba(0, 0, 0, 0.12);
+}
+
+/* Contained Button - Primary */
+.button-primary {
+    -fx-background-color: -fx-primary;
+    -fx-text-fill: white;
+    /* Elevation 2 */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 4, 0, 0, 2);
+}
+
+.button-primary:hover {
+    -fx-background-color: derive(-fx-primary, 20%);
+    /* Elevation 4 on hover */
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 5, 0, 0, 4);
+}
+
+.button-primary:pressed {
+    -fx-background-color: -fx-primary-dark;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 8, 0, 0, 8);
+}
+
+/* Contained Button - Accent */
+.button-accent {
+    -fx-background-color: -fx-accent;
+    -fx-text-fill: white;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 4, 0, 0, 2);
+}
+
+.button-accent:hover {
+    -fx-background-color: derive(-fx-accent, 20%);
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.14), 5, 0, 0, 4);
+}
+
+/* =============================================================================
+ * Typography Specifics
+ * ============================================================================= */
+.headline-6 {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.subtitle-1 {
+    -fx-font-size: 16px;
+    -fx-text-fill: -fx-text-primary;
+}
+
+.body-2 {
+    -fx-font-size: 14px;
+    -fx-text-fill: -fx-text-secondary;
+}
